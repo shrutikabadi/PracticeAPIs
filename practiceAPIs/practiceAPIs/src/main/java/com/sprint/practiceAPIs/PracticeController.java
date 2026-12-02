@@ -11,5 +11,9 @@ public class PracticeController {
         return "<h1>Hello this is Shruti !!!</h1>";
     }
 
+    @GetMapping("/Aravind")
+    public String aravind(){
+        return "<h1>Hello this is Aravind !!! what about you </h1>";
+    }
 
 }
