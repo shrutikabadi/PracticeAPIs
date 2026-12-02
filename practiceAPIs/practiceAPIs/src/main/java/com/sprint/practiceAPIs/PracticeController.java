@@ -11,5 +11,10 @@ public class PracticeController {
         return "<h1>Hello this is Shruti !!!</h1>";
     }
 
+    @GetMapping("/mayuri")
+    public String mayuri(){
+        return "<h1>Hello this is Mayuri !!!</h1>";
+    }
+
 
 }
