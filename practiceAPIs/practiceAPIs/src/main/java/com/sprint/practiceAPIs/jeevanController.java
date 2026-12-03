@@ -6,7 +6,7 @@ import org.springframework.web.bind.annotation.GetMapping;
 
 @RestController
 @RequestMapping("/api")
-public class PracticeController {
+public class jeevanController {
 
     @GetMapping("/jeevan")
     public String jeevan() {
