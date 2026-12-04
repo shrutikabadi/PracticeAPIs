@@ -11,5 +11,10 @@ public class PracticeController {
         return "<h1>Hello this is Shruti !!!</h1>";
     }
 
+    @GetMapping("/tanvi")
+    public String tanvi(){
+        return "<h1>Hello this is Tanvi !!!</h1>";
+    }
+
 
 }
